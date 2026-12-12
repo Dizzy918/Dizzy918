@@ -6,7 +6,7 @@ Software developer in Sofia, Bulgaria, in my final year at TUES (Technological S
 
 ### Recently
 
-- 🏆 **1st place, Amusnet Hackathon 2.0** (November 2026) with [After the Shutter](https://dizzy918.github.io/projects/after-the-shutter.html), a 3D butterfly-effect game built in 33 hours. I built the world in Blender.
+- 🏆 **1st place, Amusnet Hackathon 2.0** (November 2026) with [After the Shutter](https://dizzy918.github.io/projects/after-the-shutter.html), a 3D butterfly-effect game built in 36 hours. I built the world in Blender.
 - **HackTUES 12 finalist** (March 2026) with [LYME](https://dizzy918.github.io/projects/lyme.html): live video over a laser beam, with an AI security camera on the far end.
 - Internships at **Engineer Access** (Python job-ingestion pipelines) and **Raisen** (stereo vision for an autonomous rover), summer 2026.
 
@@ -20,7 +20,7 @@ Software developer in Sofia, Bulgaria, in my final year at TUES (Technological S
 | [**LYME**](https://github.com/Dizzy918/LYME) | Analog video over a laser beam, plus a real-time AI security camera |
 | [**ClearWake Routing**](https://github.com/Dizzy918/ClearWake-Routing) | Maritime routing API: weather-aware A*, dynamic no-go zones |
 | [**FitnessTracker**](https://github.com/Dizzy918/fitness-tracker) | Training database for iOS and macOS with FIT import and Strava sync |
-| [**Bean Flames**](https://github.com/Dizzy918/bean-flames-bg) | Website for a startup turning coffee grounds into heating pellets, live at [beanflames.online](https://beanflames.online) |
+| [**Bean Flames**](https://github.com/Dizzy918/bean-flames-bg) | Website for a startup turning coffee grounds into heating pellets |
 
 ### Tools I use
 
